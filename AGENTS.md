@@ -1,4 +1,3 @@
-
 # Sustainly - Project Instructions
 
 ## 1. Project Overview
@@ -81,4 +80,3 @@ The current task is repository foundation only.
 
 Do not implement business APIs, frontend features, smart contract
 business logic, database schemas, or blockchain integration in this phase.
-

@@ -5,13 +5,13 @@
 Sustainly is a Web3 open-source sponsorship platform connecting
 open-source projects, developers, and sponsors.
 
-Our goal is to make it easier for people to finacially support
+Our goal is to make it easier for people to financially support
 the open-source software they rely on.
 
 ## Project Principles
 
 - Open-source first.
-- Github repository as the initial project identity.
+- GitHub repository as the initial project identity.
 - Direct wallet-to-wallet sponsorship.
 - Non-custodial payment model.
 - Transparent on-chain sponsorship records.
