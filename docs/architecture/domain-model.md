@@ -643,4 +643,45 @@ The following details require further validation before database schema and appl
 
 - The exact GitHub permission threshold required for initial project registration.
 - How frequently GitHub permissions should be refreshed.
-- Whether a project owner
+- Whether a project owner can transfer ownership to another maintainer.
+- How the platform handles loss of GitHub repository permissions.
+- Whether project ownership transfer requires confirmation from the new owner.
+
+### 7.3 Project and Smart Contract
+
+- The exact format and generation mechanism of `onchain_project_id`.
+- Whether the project identifier is immutable after registration.
+- The exact contract mechanism for updating a payout address.
+- Whether payout address changes require an on-chain transaction.
+- How Backend configuration stays synchronized with contract state.
+- Whether project suspension or archival should trigger any optional contract-level restrictions.
+
+### 7.4 Sponsorship and Indexing
+
+- The exact smart contract event definition.
+- Whether the contract supports multiple sponsorship events in one transaction.
+- The chain confirmation threshold.
+- The reorganization recovery and rescan policy.
+- Whether reverted transactions need separate indexing records.
+- How historical sponsorship data is exposed to users who have not linked their wallet to a Sustainly account.
+
+These decisions should be resolved in the relevant architecture phases without changing the fundamental domain boundaries.
+
+## 8. Out of Scope
+
+The MVP domain model does not include:
+
+- ERC-20 token sponsorships.
+- Recurring sponsorship subscriptions.
+- Multi-chain project configuration.
+- Multi-recipient payout splits.
+- NFT-based rewards.
+- Bounty management.
+- Contributor reward distribution.
+- Platform custody or escrow.
+- Dynamic multi-repository project associations.
+- Shared maintainer organizations.
+- Complex wallet ownership and delegation systems.
+- Advanced governance and project treasury management.
+
+These capabilities may be introduced in later phases without compromising the current domain boundaries.
